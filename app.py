@@ -4,3 +4,10 @@ def add(a, b):
     if isinstance(a, bool) or isinstance(b, bool):
         raise TypeError("a and b must be numbers")
     return a + b
+
+
+def subtract(a, b):
+    for x in (a, b):
+        if isinstance(x, bool) or not isinstance(x, (int, float)):
+            raise TypeError("a and b must be numbers")
+    return a - b
